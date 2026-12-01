@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 280" width="220" height="280" style="color:#FFFFFF">
+
+  <!-- Outer and inner oval mirror frame -->
+  <ellipse cx="110" cy="140" rx="74" ry="114" fill="#000000" stroke="currentColor" stroke-width="5.5"/>
+  <ellipse cx="110" cy="140" rx="60" ry="98" fill="none" stroke="currentColor" stroke-width="4.2"/>
+  <!-- Diagonal reflection sheen lines -->
+  <line x1="72" y1="96" x2="112" y2="56" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="68" y1="130" x2="132" y2="66" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="88" y1="140" x2="128" y2="100" stroke="currentColor" stroke-width="4.2" stroke-linecap="round"/>
+
+</svg>

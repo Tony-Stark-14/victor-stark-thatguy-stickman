@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 360" width="180" height="360" style="color:#FFFFFF">
+  <path d="M 90.0 108.0 Q 90.2 165.1 90.0 224.0" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 90.0 224.0 Q 75.1 283.2 62.0 344.0" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 90.0 224.0 Q 103.1 284.1 118.0 344.0" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 90 124 Q 87 162 77 164 Q 62 164 48 160" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 90.0 124.0 Q 102.3 160.5 115.0 198.0" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 90.0 18.1 Q 90.0 18.1 96.3 18.5 Q 102.7 18.9 108.4 21.6 Q 114.2 24.4 118.9 28.6 Q 123.6 32.9 127.3 38.1 Q 131.1 43.2 132.7 49.4 Q 134.3 55.6 134.7 62.1 Q 135.1 68.5 132.8 74.5 Q 130.5 80.5 127.3 86.0 Q 124.1 91.5 119.2 95.7 Q 114.4 99.9 108.4 102.1 Q 102.4 104.3 96.2 105.8 Q 90.0 107.3 83.7 106.0 Q 77.5 104.7 71.3 102.7 Q 65.1 100.7 60.4 96.2 Q 55.6 91.8 52.1 86.4 Q 48.6 80.9 46.6 74.7 Q 44.7 68.5 45.7 62.1 Q 46.6 55.8 48.4 49.8 Q 50.1 43.8 52.9 38.0 Q 55.7 32.3 60.4 27.8 Q 65.2 23.4 71.3 21.2 Q 77.3 18.9 83.7 18.5 Z" fill="#000000" stroke="currentColor" stroke-width="4.8"/>
+  <path d="M 88 15 C 52 18 36 52 34 115 C 33 155 34 195 36 226" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M 88 17 C 58 22 44 55 42 118 C 40 160 40 198 42 232" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 88 19 C 64 26 50 58 48 122 C 46 164 46 196 47 224" fill="none" stroke="currentColor" stroke-width="3.0" stroke-linecap="round"/>
+  <path d="M 92 15 C 128 18 144 52 146 115 C 147 155 146 195 144 226" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M 92 17 C 122 22 136 55 138 118 C 140 160 140 198 138 232" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 92 19 C 116 26 130 58 132 122 C 134 164 134 196 133 224" fill="none" stroke="currentColor" stroke-width="3.0" stroke-linecap="round"/>
+  <circle cx="75.0" cy="57.0" r="4.2" fill="currentColor"/>
+  <circle cx="105.0" cy="57.0" r="4.2" fill="currentColor"/>
+  <path d="M 83.0 76.0 Q 90.0 85.0 97.0 76.0" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

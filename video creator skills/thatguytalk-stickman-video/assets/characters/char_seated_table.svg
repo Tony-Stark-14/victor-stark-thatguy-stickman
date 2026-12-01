@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290" width="420" height="290" style="color:#FFFFFF">
+
+  <!-- Table -->
+  <line x1="145" y1="150" x2="275" y2="150" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+  <line x1="210" y1="150" x2="210" y2="260" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 165 268 L 210 245 L 255 268" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Left chair + person -->
+  <path d="M 38 120 L 38 265 M 38 205 L 124 205 L 124 268" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 86 112 L 74 195 L 130 198 L 136 268" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 86 118 L 125 170" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="96" cy="70" r="38" fill="#000000" stroke="currentColor" stroke-width="4.8"/>
+  <circle cx="90" cy="64" r="3.5" fill="currentColor"/><circle cx="110" cy="64" r="3.5" fill="currentColor"/>
+  <line x1="96" y1="80" x2="106" y2="80" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Right chair + person -->
+  <path d="M 382 120 L 382 265 M 382 205 L 296 205 L 296 268" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 334 112 L 346 195 L 290 198 L 284 268" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 334 118 L 295 170" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="324" cy="70" r="38" fill="#000000" stroke="currentColor" stroke-width="4.8"/>
+  <circle cx="310" cy="64" r="3.5" fill="currentColor"/><circle cx="330" cy="64" r="3.5" fill="currentColor"/>
+  <line x1="314" y1="80" x2="324" y2="80" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/>
+
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 360" width="180" height="360" style="color:#FFFFFF">
+  <path d="M 90.0 123.0 Q 89.1 176.6 90.0 232.0" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 90.0 232.0 Q 75.8 289.2 62.0 346.0" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 90.0 232.0 Q 103.9 289.6 118.0 346.0" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 90.0 138.0 Q 76.8 172.0 65.0 206.0" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 90.0 138.0 Q 102.4 171.1 115.0 206.0" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 90.0 34.1 Q 90.0 34.1 96.5 34.0 Q 102.9 34.0 108.5 37.3 Q 114.0 40.7 118.8 44.7 Q 123.7 48.8 127.7 53.9 Q 131.7 58.9 133.4 65.2 Q 135.0 71.5 134.3 77.9 Q 133.5 84.3 132.0 90.4 Q 130.6 96.5 127.0 101.7 Q 123.4 107.0 119.0 111.6 Q 114.6 116.2 108.6 118.7 Q 102.7 121.1 96.3 122.3 Q 90.0 123.5 83.5 122.9 Q 77.0 122.3 71.4 119.0 Q 65.8 115.7 61.3 111.3 Q 56.7 106.8 52.6 101.9 Q 48.6 96.9 47.0 90.7 Q 45.5 84.4 45.5 78.0 Q 45.5 71.6 46.8 65.2 Q 48.1 58.8 51.8 53.5 Q 55.5 48.1 60.3 43.7 Q 65.1 39.3 71.3 37.3 Q 77.5 35.4 83.7 34.8 Z" fill="#000000" stroke="currentColor" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M 56 44 C 60 20 84 6 116 8 L 102 22 L 134 16 L 112 30 L 136 33 C 118 44 82 40 56 44 Z" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 68.0 76.0 Q 75.0 65.0 82.0 76.0" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 98.0 76.0 Q 105.0 65.0 112.0 76.0" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 74.0 91.0 Q 90.0 110.0 106.0 91.0" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

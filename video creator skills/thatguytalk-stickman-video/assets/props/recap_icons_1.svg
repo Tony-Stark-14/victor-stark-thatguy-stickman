@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 440" width="80" height="440" style="color:#FFFFFF">
+  <!-- Icon 1: Mini breath waves at y=42 -->
+  <path d="M 14 30 Q 34 23 54 28 Q 66 32 68 23" fill="none" stroke="#0A70F8" stroke-width="4.0" stroke-linecap="round"/>
+  <path d="M 12 42 Q 38 38 66 42" fill="none" stroke="#0A70F8" stroke-width="4.0" stroke-linecap="round"/>
+  <path d="M 16 54 Q 36 60 54 53 Q 62 51 66 58" fill="none" stroke="#0A70F8" stroke-width="4.0" stroke-linecap="round"/>
+</svg>

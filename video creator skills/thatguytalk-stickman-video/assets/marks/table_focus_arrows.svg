@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120" style="color:#4EEB2B">
+  <!-- Three converging attention arrows pointing down-center toward speaker -->
+  <path d="M 64 34 Q 134 32 184 74" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M 164 76 L 186 78 L 182 56" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="230" y1="18" x2="230" y2="76" stroke="currentColor" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M 216 62 L 230 80 L 244 62" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 396 34 Q 326 32 276 74" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M 278 56 L 274 78 L 296 76" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

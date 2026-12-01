@@ -1,0 +1,2449 @@
+{
+  "version": "1.0.0",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "background": "#000000"
+  },
+  "colors": {
+    "white": "#FFFFFF",
+    "green": "#4EEB2B",
+    "red": "#DA0910",
+    "blue": "#0A70F8",
+    "yellow": "#F8F81A",
+    "purple": "#C817CC",
+    "dimmed": "#5A5A5A"
+  },
+  "assets": [
+    {
+      "id": "char_you_neutral",
+      "kind": "character",
+      "file": "characters/char_you_neutral.svg",
+      "tags": [
+        "you",
+        "character",
+        "neutral",
+        "standing"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_smile",
+      "kind": "character",
+      "file": "characters/char_you_smile.svg",
+      "tags": [
+        "you",
+        "character",
+        "smile",
+        "happy",
+        "friendly"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_beaming",
+      "kind": "character",
+      "file": "characters/char_you_beaming.svg",
+      "tags": [
+        "you",
+        "character",
+        "beaming",
+        "excited",
+        "joy"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_gesture",
+      "kind": "character",
+      "file": "characters/char_you_gesture.svg",
+      "tags": [
+        "you",
+        "character",
+        "talking",
+        "gesture",
+        "explaining"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_gesture_smile",
+      "kind": "character",
+      "file": "characters/char_you_gesture_smile.svg",
+      "tags": [
+        "you",
+        "character",
+        "talking",
+        "smile",
+        "friendly"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_worried",
+      "kind": "character",
+      "file": "characters/char_you_worried.svg",
+      "tags": [
+        "you",
+        "character",
+        "worried",
+        "anxious",
+        "nervous"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_open_mouth",
+      "kind": "character",
+      "file": "characters/char_you_open_mouth.svg",
+      "tags": [
+        "you",
+        "character",
+        "speaking",
+        "surprised"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_hand_chin",
+      "kind": "character",
+      "file": "characters/char_you_hand_chin.svg",
+      "tags": [
+        "you",
+        "character",
+        "thinking",
+        "remembering",
+        "pondering"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_arms_up",
+      "kind": "character",
+      "file": "characters/char_you_arms_up.svg",
+      "tags": [
+        "you",
+        "character",
+        "excited",
+        "celebrate",
+        "enthusiasm"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_arms_folded",
+      "kind": "character",
+      "file": "characters/char_you_arms_folded.svg",
+      "tags": [
+        "you",
+        "character",
+        "closed",
+        "guard",
+        "skeptical"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_shrug",
+      "kind": "character",
+      "file": "characters/char_you_shrug.svg",
+      "tags": [
+        "you",
+        "character",
+        "confused",
+        "unsure",
+        "shrug"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_clipboard",
+      "kind": "character",
+      "file": "characters/char_you_clipboard.svg",
+      "tags": [
+        "you",
+        "character",
+        "interview",
+        "checklist",
+        "studying"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_magnifying_glass",
+      "kind": "character",
+      "file": "characters/char_you_magnifying_glass.svg",
+      "tags": [
+        "you",
+        "character",
+        "searching",
+        "curious",
+        "hunting"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_walking",
+      "kind": "character",
+      "file": "characters/char_you_walking.svg",
+      "tags": [
+        "you",
+        "walking",
+        "leaving",
+        "exiting"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_brain_head",
+      "kind": "character",
+      "file": "characters/char_you_brain_head.svg",
+      "tags": [
+        "you",
+        "brain",
+        "overthinking",
+        "mind"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_you_worried_ticks",
+      "kind": "character",
+      "file": "characters/char_you_worried_ticks.svg",
+      "tags": [
+        "you",
+        "anxiety",
+        "stress",
+        "nervous",
+        "worried"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_spiky_neutral",
+      "kind": "character",
+      "file": "characters/char_spiky_neutral.svg",
+      "tags": [
+        "partner",
+        "spiky",
+        "neutral"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_spiky_smile",
+      "kind": "character",
+      "file": "characters/char_spiky_smile.svg",
+      "tags": [
+        "partner",
+        "spiky",
+        "smile",
+        "friendly"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_spiky_beaming",
+      "kind": "character",
+      "file": "characters/char_spiky_beaming.svg",
+      "tags": [
+        "partner",
+        "spiky",
+        "beaming",
+        "excited"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_spiky_gesture",
+      "kind": "character",
+      "file": "characters/char_spiky_gesture.svg",
+      "tags": [
+        "partner",
+        "spiky",
+        "talking",
+        "gesture"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_longhair_neutral",
+      "kind": "character",
+      "file": "characters/char_longhair_neutral.svg",
+      "tags": [
+        "partner",
+        "longhair",
+        "neutral"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_longhair_smile",
+      "kind": "character",
+      "file": "characters/char_longhair_smile.svg",
+      "tags": [
+        "partner",
+        "longhair",
+        "smile",
+        "friendly"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_longhair_gesture",
+      "kind": "character",
+      "file": "characters/char_longhair_gesture.svg",
+      "tags": [
+        "partner",
+        "longhair",
+        "talking",
+        "gesture"
+      ],
+      "viewBox": "0 0 180 360",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_closeup_thinking",
+      "kind": "character",
+      "file": "characters/char_closeup_thinking.svg",
+      "tags": [
+        "closeup",
+        "thinking",
+        "remember",
+        "internal"
+      ],
+      "viewBox": "0 0 560 780",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed"
+      ]
+    },
+    {
+      "id": "char_closeup_neutral",
+      "kind": "character",
+      "file": "characters/char_closeup_neutral.svg",
+      "tags": [
+        "closeup",
+        "neutral",
+        "face",
+        "internal"
+      ],
+      "viewBox": "0 0 460 520",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed"
+      ]
+    },
+    {
+      "id": "char_closeup_smile",
+      "kind": "character",
+      "file": "characters/char_closeup_smile.svg",
+      "tags": [
+        "closeup",
+        "smile",
+        "face",
+        "internal"
+      ],
+      "viewBox": "0 0 460 520",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed"
+      ]
+    },
+    {
+      "id": "char_closeup_beaming",
+      "kind": "character",
+      "file": "characters/char_closeup_beaming.svg",
+      "tags": [
+        "closeup",
+        "beaming",
+        "face",
+        "internal"
+      ],
+      "viewBox": "0 0 460 520",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed"
+      ]
+    },
+    {
+      "id": "char_closeup_worried",
+      "kind": "character",
+      "file": "characters/char_closeup_worried.svg",
+      "tags": [
+        "closeup",
+        "worried",
+        "face",
+        "internal"
+      ],
+      "viewBox": "0 0 460 520",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed"
+      ]
+    },
+    {
+      "id": "char_crowd_five",
+      "kind": "character",
+      "file": "characters/char_crowd_five.svg",
+      "tags": [
+        "crowd",
+        "people",
+        "everyone",
+        "everybody",
+        "group"
+      ],
+      "viewBox": "0 0 600 400",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "dimmed",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "char_seated_table",
+      "kind": "character",
+      "file": "characters/char_seated_table.svg",
+      "tags": [
+        "seated",
+        "conversation",
+        "memory",
+        "table"
+      ],
+      "viewBox": "0 0 420 290",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "clock_simple",
+      "kind": "prop",
+      "file": "props/clock_simple.svg",
+      "tags": [
+        "time",
+        "hour",
+        "clock",
+        "minutes"
+      ],
+      "viewBox": "0 0 180 180",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "blue",
+        "white"
+      ]
+    },
+    {
+      "id": "clock_alarm",
+      "kind": "prop",
+      "file": "props/clock_alarm.svg",
+      "tags": [
+        "alarm",
+        "waking",
+        "early",
+        "morning",
+        "clock"
+      ],
+      "viewBox": "0 0 220 240",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "smartphone",
+      "kind": "prop",
+      "file": "props/smartphone.svg",
+      "tags": [
+        "phone",
+        "smartphone",
+        "device",
+        "distraction",
+        "check"
+      ],
+      "viewBox": "0 0 140 240",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "thought_bubble",
+      "kind": "prop",
+      "file": "props/thought_bubble.svg",
+      "tags": [
+        "thought",
+        "thinking",
+        "bubble",
+        "mind"
+      ],
+      "viewBox": "0 0 320 220",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "thought_cloud",
+      "kind": "prop",
+      "file": "props/thought_cloud.svg",
+      "tags": [
+        "memory",
+        "imagination",
+        "thought",
+        "cloud",
+        "remember"
+      ],
+      "viewBox": "0 0 1180 540",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "heart_large",
+      "kind": "prop",
+      "file": "props/heart_large.svg",
+      "tags": [
+        "feeling",
+        "emotion",
+        "felt",
+        "heart",
+        "connection"
+      ],
+      "viewBox": "0 0 360 340",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red",
+        "white"
+      ]
+    },
+    {
+      "id": "heart_small",
+      "kind": "prop",
+      "file": "props/heart_small.svg",
+      "tags": [
+        "feeling",
+        "emotion",
+        "heart",
+        "small"
+      ],
+      "viewBox": "0 0 360 340",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 0.35,
+      "allowed_colors": [
+        "red",
+        "white"
+      ]
+    },
+    {
+      "id": "lightbulb",
+      "kind": "prop",
+      "file": "props/lightbulb.svg",
+      "tags": [
+        "idea",
+        "insight",
+        "clever",
+        "lightbulb",
+        "realize"
+      ],
+      "viewBox": "0 0 180 230",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "yellow",
+        "green"
+      ]
+    },
+    {
+      "id": "brain",
+      "kind": "prop",
+      "file": "props/brain.svg",
+      "tags": [
+        "brain",
+        "mind",
+        "head",
+        "thinking",
+        "cognition"
+      ],
+      "viewBox": "0 0 180 140",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "browser_window",
+      "kind": "prop",
+      "file": "props/browser_window.svg",
+      "tags": [
+        "browser",
+        "tab",
+        "tabs",
+        "attention",
+        "focus",
+        "mental"
+      ],
+      "viewBox": "0 0 640 460",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "coffee_cup",
+      "kind": "prop",
+      "file": "props/coffee_cup.svg",
+      "tags": [
+        "coffee",
+        "cafe",
+        "line",
+        "casual"
+      ],
+      "viewBox": "0 0 160 170",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "elevator_doors",
+      "kind": "prop",
+      "file": "props/elevator_doors.svg",
+      "tags": [
+        "elevator",
+        "awkward",
+        "small_talk"
+      ],
+      "viewBox": "0 0 160 200",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "disco_ball",
+      "kind": "prop",
+      "file": "props/disco_ball.svg",
+      "tags": [
+        "party",
+        "disco",
+        "social",
+        "event"
+      ],
+      "viewBox": "0 0 160 180",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "eye",
+      "kind": "prop",
+      "file": "props/eye.svg",
+      "tags": [
+        "watch",
+        "watching",
+        "look",
+        "eye",
+        "observe"
+      ],
+      "viewBox": "0 0 140 86",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "ear",
+      "kind": "prop",
+      "file": "props/ear.svg",
+      "tags": [
+        "listen",
+        "listening",
+        "hear",
+        "ear",
+        "voice"
+      ],
+      "viewBox": "0 0 100 140",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "speaker_icon",
+      "kind": "prop",
+      "file": "props/speaker_icon.svg",
+      "tags": [
+        "loud",
+        "voice",
+        "sound",
+        "volume",
+        "speaker"
+      ],
+      "viewBox": "0 0 160 120",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "brick_wall",
+      "kind": "prop",
+      "file": "props/brick_wall.svg",
+      "tags": [
+        "wall",
+        "barrier",
+        "obstacle",
+        "block",
+        "in_the_way"
+      ],
+      "viewBox": "0 0 360 280",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "doorway",
+      "kind": "prop",
+      "file": "props/doorway.svg",
+      "tags": [
+        "door",
+        "enter",
+        "walk_in",
+        "entrance",
+        "doorway"
+      ],
+      "viewBox": "0 0 180 300",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "game_controller",
+      "kind": "prop",
+      "file": "props/game_controller.svg",
+      "tags": [
+        "game",
+        "play",
+        "controller",
+        "fun"
+      ],
+      "viewBox": "0 0 420 260",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "magnifying_glass",
+      "kind": "prop",
+      "file": "props/magnifying_glass.svg",
+      "tags": [
+        "hunt",
+        "search",
+        "curiosity",
+        "clues",
+        "magnifying_glass",
+        "inspect"
+      ],
+      "viewBox": "0 0 360 400",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "clipboard",
+      "kind": "prop",
+      "file": "props/clipboard.svg",
+      "tags": [
+        "clipboard",
+        "interview",
+        "notes",
+        "questions"
+      ],
+      "viewBox": "0 0 160 210",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "bread_loaf",
+      "kind": "prop",
+      "file": "props/bread_loaf.svg",
+      "tags": [
+        "baking",
+        "bread",
+        "sourdough",
+        "passion",
+        "hobby"
+      ],
+      "viewBox": "0 0 180 130",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "tshirt",
+      "kind": "prop",
+      "file": "props/tshirt.svg",
+      "tags": [
+        "laundry",
+        "shirt",
+        "tshirt",
+        "chore",
+        "mundane"
+      ],
+      "viewBox": "0 0 180 160",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "test_page",
+      "kind": "prop",
+      "file": "props/test_page.svg",
+      "tags": [
+        "test",
+        "exam",
+        "document",
+        "page",
+        "paper"
+      ],
+      "viewBox": "0 0 220 290",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "test_page_f",
+      "kind": "prop",
+      "file": "props/test_page_f.svg",
+      "tags": [
+        "fail",
+        "grade_f",
+        "judgment",
+        "exam",
+        "test"
+      ],
+      "viewBox": "0 0 220 290",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "lined_sheet",
+      "kind": "prop",
+      "file": "props/lined_sheet.svg",
+      "tags": [
+        "sheet",
+        "note",
+        "list",
+        "page"
+      ],
+      "viewBox": "0 0 110 140",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "question_giant",
+      "kind": "prop",
+      "file": "props/question_giant.svg",
+      "tags": [
+        "question",
+        "mystery",
+        "unknown",
+        "why"
+      ],
+      "viewBox": "0 0 200 270",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.5,
+      "allowed_colors": [
+        "white",
+        "blue",
+        "yellow"
+      ]
+    },
+    {
+      "id": "question_small",
+      "kind": "prop",
+      "file": "props/question_small.svg",
+      "tags": [
+        "question",
+        "confused",
+        "wonder",
+        "unnamed"
+      ],
+      "viewBox": "0 0 200 270",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 0.72,
+      "allowed_colors": [
+        "blue",
+        "white",
+        "yellow"
+      ]
+    },
+    {
+      "id": "starburst_questions",
+      "kind": "prop",
+      "file": "props/starburst_questions.svg",
+      "tags": [
+        "confusion",
+        "mystery",
+        "starburst",
+        "question_cluster"
+      ],
+      "viewBox": "0 0 360 220",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "yellow"
+      ]
+    },
+    {
+      "id": "scribble_cloud",
+      "kind": "prop",
+      "file": "props/scribble_cloud.svg",
+      "tags": [
+        "overthinking",
+        "chaos",
+        "spiral",
+        "head"
+      ],
+      "viewBox": "0 0 220 120",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "red"
+      ]
+    },
+    {
+      "id": "battery_icon",
+      "kind": "prop",
+      "file": "props/battery_icon.svg",
+      "tags": [
+        "energy",
+        "battery",
+        "charge",
+        "power"
+      ],
+      "viewBox": "0 0 320 170",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "cursor_arrow",
+      "kind": "prop",
+      "file": "props/cursor_arrow.svg",
+      "tags": [
+        "cursor",
+        "click",
+        "select"
+      ],
+      "viewBox": "0 0 80 100",
+      "anchor": [
+        0.2,
+        0.12
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "shower_head",
+      "kind": "prop",
+      "file": "props/shower_head.svg",
+      "tags": [
+        "shower",
+        "water",
+        "later",
+        "reflection"
+      ],
+      "viewBox": "0 0 180 200",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "ball",
+      "kind": "prop",
+      "file": "props/ball.svg",
+      "tags": [
+        "ball",
+        "throw",
+        "catch",
+        "metaphor",
+        "game"
+      ],
+      "viewBox": "0 0 140 140",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "red",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "mirror_frame",
+      "kind": "prop",
+      "file": "props/mirror_frame.svg",
+      "tags": [
+        "mirror",
+        "slow_mirror",
+        "reflect",
+        "repeat"
+      ],
+      "viewBox": "0 0 220 280",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "breath_waves",
+      "kind": "prop",
+      "file": "props/breath_waves.svg",
+      "tags": [
+        "breath",
+        "breathe",
+        "exhale",
+        "pause",
+        "calm"
+      ],
+      "viewBox": "0 0 220 120",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue",
+        "green"
+      ]
+    },
+    {
+      "id": "fork_plate",
+      "kind": "prop",
+      "file": "props/fork_plate.svg",
+      "tags": [
+        "lunch",
+        "fork",
+        "plate",
+        "meal",
+        "table"
+      ],
+      "viewBox": "0 0 220 160",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "meeting_table",
+      "kind": "prop",
+      "file": "props/meeting_table.svg",
+      "tags": ["meeting", "table", "insult", "conference"],
+      "viewBox": "0 0 280 200",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "red"]
+    },
+    {
+      "id": "hourglass_3h",
+      "kind": "prop",
+      "file": "props/hourglass_3h.svg",
+      "tags": ["hourglass", "later", "time", "3hrs"],
+      "viewBox": "0 0 220 260",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["blue", "white"]
+    },
+    {
+      "id": "calm_shield",
+      "kind": "prop",
+      "file": "props/calm_shield.svg",
+      "tags": ["shield", "calm", "method", "protect"],
+      "viewBox": "0 0 200 220",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["green", "white", "blue"]
+    },
+    {
+      "id": "pause_bars",
+      "kind": "prop",
+      "file": "props/pause_bars.svg",
+      "tags": ["pause", "wait", "end", "hold"],
+      "viewBox": "0 0 180 180",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["blue", "white", "green"]
+    },
+    {
+      "id": "flying_notecards",
+      "kind": "prop",
+      "file": "props/flying_notecards.svg",
+      "tags": ["notecards", "lines", "vanish", "comeback"],
+      "viewBox": "0 0 280 220",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "yellow", "blue"]
+    },
+    {
+      "id": "frozen_fork",
+      "kind": "prop",
+      "file": "props/frozen_fork.svg",
+      "tags": ["fork", "freeze", "ears", "warm"],
+      "viewBox": "0 0 200 220",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "red"]
+    },
+    {
+      "id": "rewind_loop",
+      "kind": "prop",
+      "file": "props/rewind_loop.svg",
+      "tags": ["rewind", "replay", "afternoon", "memory"],
+      "viewBox": "0 0 260 220",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["blue", "white", "red"]
+    },
+    {
+      "id": "barbed_dart",
+      "kind": "prop",
+      "file": "props/barbed_dart.svg",
+      "tags": ["dart", "insult", "shot", "attack"],
+      "viewBox": "0 0 260 140",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["red", "white"]
+    },
+    {
+      "id": "bat_swing",
+      "kind": "prop",
+      "file": "props/bat_swing.svg",
+      "tags": ["bat", "swing", "ball", "react"],
+      "viewBox": "0 0 220 220",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "red"]
+    },
+    {
+      "id": "game_on_flag",
+      "kind": "prop",
+      "file": "props/game_on_flag.svg",
+      "tags": ["flag", "play", "game_on", "agreed"],
+      "viewBox": "0 0 220 220",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["green", "white", "yellow"]
+    },
+    {
+      "id": "breath_wave_2s",
+      "kind": "prop",
+      "file": "props/breath_wave_2s.svg",
+      "tags": ["breath", "2sec", "seconds", "pause"],
+      "viewBox": "0 0 240 160",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["blue", "green", "white"]
+    },
+    {
+      "id": "mask_falling",
+      "kind": "prop",
+      "file": "props/mask_falling.svg",
+      "tags": ["mask", "spike", "truth", "expose"],
+      "viewBox": "0 0 220 240",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "red"]
+    },
+    {
+      "id": "heavy_silence_block",
+      "kind": "prop",
+      "file": "props/heavy_silence_block.svg",
+      "tags": ["silence", "heavy", "ellipsis", "wait"],
+      "viewBox": "0 0 240 200",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "blue"]
+    },
+    {
+      "id": "tug_of_war",
+      "kind": "prop",
+      "file": "props/tug_of_war.svg",
+      "tags": ["fight", "conflict", "rope", "tug"],
+      "viewBox": "0 0 420 240",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "red"]
+    },
+    {
+      "id": "chair_lean_back",
+      "kind": "prop",
+      "file": "props/chair_lean_back.svg",
+      "tags": ["chair", "lean", "shift", "uncomfortable"],
+      "viewBox": "0 0 200 320",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "dimmed"]
+    },
+    {
+      "id": "trophy_crossed",
+      "kind": "prop",
+      "file": "props/trophy_crossed.svg",
+      "tags": ["trophy", "victory", "lap", "ego"],
+      "viewBox": "0 0 200 220",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "yellow"]
+    },
+    {
+      "id": "cracking_joke_mask",
+      "kind": "prop",
+      "file": "props/cracking_joke_mask.svg",
+      "tags": ["mask", "crack", "joke", "falls_apart"],
+      "viewBox": "0 0 240 240",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "red"]
+    },
+    {
+      "id": "mini_breath",
+      "kind": "prop",
+      "file": "props/mini_breath.svg",
+      "tags": ["mini", "breath", "recap"],
+      "viewBox": "0 0 80 80",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["blue", "white", "green"]
+    },
+    {
+      "id": "mini_mirror",
+      "kind": "prop",
+      "file": "props/mini_mirror.svg",
+      "tags": ["mini", "mirror", "recap"],
+      "viewBox": "0 0 80 80",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white", "blue", "green"]
+    },
+    {
+      "id": "mini_question",
+      "kind": "prop",
+      "file": "props/mini_question.svg",
+      "tags": ["mini", "question", "recap"],
+      "viewBox": "0 0 80 80",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["blue", "white", "green"]
+    },
+    {
+      "id": "mini_forward",
+      "kind": "prop",
+      "file": "props/mini_forward.svg",
+      "tags": ["mini", "forward", "recap"],
+      "viewBox": "0 0 80 80",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["green", "white"]
+    },
+    {
+      "id": "recap_icons_1",
+      "kind": "prop",
+      "file": "props/recap_icons_1.svg",
+      "tags": ["recap", "step1"],
+      "viewBox": "0 0 80 440",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white"]
+    },
+    {
+      "id": "recap_icons_2",
+      "kind": "prop",
+      "file": "props/recap_icons_2.svg",
+      "tags": ["recap", "step2"],
+      "viewBox": "0 0 80 440",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white"]
+    },
+    {
+      "id": "recap_icons_3",
+      "kind": "prop",
+      "file": "props/recap_icons_3.svg",
+      "tags": ["recap", "step3"],
+      "viewBox": "0 0 80 440",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white"]
+    },
+    {
+      "id": "recap_icons_4",
+      "kind": "prop",
+      "file": "props/recap_icons_4.svg",
+      "tags": ["recap", "step4"],
+      "viewBox": "0 0 80 440",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["white"]
+    },
+    {
+      "id": "table_focus_arrows",
+      "kind": "mark",
+      "file": "marks/table_focus_arrows.svg",
+      "tags": ["focus", "table", "attention", "converge"],
+      "viewBox": "0 0 460 120",
+      "anchor": [0.5, 0.5],
+      "default_scale": 1.0,
+      "allowed_colors": ["green", "blue", "white"]
+    },
+    {
+      "id": "arrow_pair_horizontal",
+      "kind": "mark",
+      "file": "marks/arrow_pair_horizontal.svg",
+      "tags": [
+        "flow",
+        "exchange",
+        "conversation",
+        "rapport",
+        "two_way"
+      ],
+      "viewBox": "0 0 520 120",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "arrow_single_right",
+      "kind": "mark",
+      "file": "marks/arrow_single_right.svg",
+      "tags": [
+        "arrow",
+        "next",
+        "leads_to",
+        "causes"
+      ],
+      "viewBox": "0 0 260 60",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green",
+        "blue",
+        "red"
+      ]
+    },
+    {
+      "id": "arrow_dashed_right",
+      "kind": "mark",
+      "file": "marks/arrow_dashed_right.svg",
+      "tags": [
+        "momentum",
+        "continue",
+        "keep_going",
+        "progression"
+      ],
+      "viewBox": "0 0 600 60",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green",
+        "red"
+      ]
+    },
+    {
+      "id": "arrow_curved_dashed",
+      "kind": "mark",
+      "file": "marks/arrow_curved_dashed.svg",
+      "tags": [
+        "missed",
+        "detour",
+        "bypass",
+        "curved_arrow"
+      ],
+      "viewBox": "0 0 260 120",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red",
+        "white",
+        "green"
+      ]
+    },
+    {
+      "id": "arrow_branching_one",
+      "kind": "mark",
+      "file": "marks/arrow_branching_one.svg",
+      "tags": [
+        "branching",
+        "examples",
+        "list",
+        "step1"
+      ],
+      "viewBox": "0 0 360 320",
+      "anchor": [
+        0.0,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "arrow_branching_two",
+      "kind": "mark",
+      "file": "marks/arrow_branching_two.svg",
+      "tags": [
+        "branching",
+        "examples",
+        "list",
+        "step2"
+      ],
+      "viewBox": "0 0 360 320",
+      "anchor": [
+        0.0,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "arrow_branching_three",
+      "kind": "mark",
+      "file": "marks/arrow_branching_three.svg",
+      "tags": [
+        "branching",
+        "examples",
+        "list",
+        "everywhere"
+      ],
+      "viewBox": "0 0 360 320",
+      "anchor": [
+        0.0,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "id": "x_mark_small",
+      "kind": "mark",
+      "file": "marks/x_mark_small.svg",
+      "tags": [
+        "negation",
+        "never",
+        "not",
+        "no",
+        "stop",
+        "x"
+      ],
+      "viewBox": "0 0 180 240",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red"
+      ]
+    },
+    {
+      "id": "x_mark_large",
+      "kind": "mark",
+      "file": "marks/x_mark_large.svg",
+      "tags": [
+        "negation",
+        "rejected",
+        "wrong",
+        "cancel",
+        "x_large"
+      ],
+      "viewBox": "0 0 280 280",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red"
+      ]
+    },
+    {
+      "id": "checkmark",
+      "kind": "mark",
+      "file": "marks/checkmark.svg",
+      "tags": [
+        "correct",
+        "good",
+        "yes",
+        "check",
+        "valid"
+      ],
+      "viewBox": "0 0 100 100",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "green"
+      ]
+    },
+    {
+      "id": "stress_ticks",
+      "kind": "mark",
+      "file": "marks/stress_ticks.svg",
+      "tags": [
+        "stress",
+        "anxiety",
+        "nervous",
+        "tension"
+      ],
+      "viewBox": "0 0 180 140",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red"
+      ]
+    },
+    {
+      "id": "lightning_bolts_up",
+      "kind": "mark",
+      "file": "marks/lightning_bolts_up.svg",
+      "tags": [
+        "energy",
+        "excitement",
+        "upward",
+        "animated",
+        "spark"
+      ],
+      "viewBox": "0 0 160 150",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "green"
+      ]
+    },
+    {
+      "id": "sparkles_four",
+      "kind": "mark",
+      "file": "marks/sparkles_four.svg",
+      "tags": [
+        "spark",
+        "sparks",
+        "excitement",
+        "shine",
+        "magic"
+      ],
+      "viewBox": "0 0 260 280",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "yellow",
+        "green"
+      ]
+    },
+    {
+      "id": "aura_rings",
+      "kind": "mark",
+      "file": "marks/aura_rings.svg",
+      "tags": [
+        "aura",
+        "vibe",
+        "presence",
+        "glow"
+      ],
+      "viewBox": "0 0 360 440",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "id": "sight_lines_fan",
+      "kind": "mark",
+      "file": "marks/sight_lines_fan.svg",
+      "tags": [
+        "attention",
+        "scrutiny",
+        "watching",
+        "focus",
+        "sight_lines"
+      ],
+      "viewBox": "0 0 260 160",
+      "anchor": [
+        0.0,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "blue",
+        "white"
+      ]
+    },
+    {
+      "id": "orbiting_questions",
+      "kind": "mark",
+      "file": "marks/orbiting_questions.svg",
+      "tags": [
+        "confused",
+        "unsure",
+        "why",
+        "questions"
+      ],
+      "viewBox": "0 0 220 120",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "blue",
+        "white"
+      ]
+    },
+    {
+      "id": "arrows_down_red",
+      "kind": "mark",
+      "file": "marks/arrows_down_red.svg",
+      "tags": [
+        "drained",
+        "flat",
+        "low_energy",
+        "downward",
+        "bad"
+      ],
+      "viewBox": "0 0 240 280",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red"
+      ]
+    },
+    {
+      "id": "loop_arrow",
+      "kind": "mark",
+      "file": "marks/loop_arrow.svg",
+      "tags": [
+        "loop",
+        "replay",
+        "cycle",
+        "repeat"
+      ],
+      "viewBox": "0 0 140 80",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "green",
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "speed_lines",
+      "kind": "mark",
+      "file": "marks/speed_lines.svg",
+      "tags": [
+        "speed",
+        "walking",
+        "fast",
+        "motion"
+      ],
+      "viewBox": "0 0 100 220",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green"
+      ]
+    },
+    {
+      "id": "radial_burst",
+      "kind": "mark",
+      "file": "marks/radial_burst.svg",
+      "tags": [
+        "disappear",
+        "poof",
+        "vanish",
+        "burst",
+        "pop"
+      ],
+      "viewBox": "0 0 180 180",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "yellow",
+        "green"
+      ]
+    },
+    {
+      "id": "conversation_badge_green",
+      "kind": "mark",
+      "file": "marks/conversation_badge_green.svg",
+      "tags": [
+        "good_conversation",
+        "great_conversation",
+        "connection",
+        "badge"
+      ],
+      "viewBox": "0 0 220 220",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "green"
+      ]
+    },
+    {
+      "id": "conversation_badge_red",
+      "kind": "mark",
+      "file": "marks/conversation_badge_red.svg",
+      "tags": [
+        "bad_conversation",
+        "failed_conversation",
+        "badge_bad"
+      ],
+      "viewBox": "0 0 220 220",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red"
+      ]
+    },
+    {
+      "id": "labeled_box_seem_interesting",
+      "kind": "mark",
+      "file": "marks/labeled_box_seem_interesting.svg",
+      "tags": [
+        "seem_interesting",
+        "goal",
+        "mindset",
+        "box"
+      ],
+      "viewBox": "0 0 420 140",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "blue",
+        "white"
+      ]
+    },
+    {
+      "id": "fine_wordart",
+      "kind": "mark",
+      "file": "marks/fine_wordart.svg",
+      "tags": [
+        "fine",
+        "mediocre",
+        "boring",
+        "enemy"
+      ],
+      "viewBox": "0 0 460 170",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red"
+      ]
+    },
+    {
+      "id": "label_energy",
+      "kind": "mark",
+      "file": "marks/label_energy.svg",
+      "tags": [
+        "energy",
+        "follow_energy"
+      ],
+      "viewBox": "0 0 560 160",
+      "anchor": [
+        0.0,
+        0.8
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "green"
+      ]
+    },
+    {
+      "id": "label_topic",
+      "kind": "mark",
+      "file": "marks/label_topic.svg",
+      "tags": [
+        "topic",
+        "not_topic"
+      ],
+      "viewBox": "0 0 560 160",
+      "anchor": [
+        0.0,
+        0.2
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red"
+      ]
+    },
+    {
+      "id": "spark_hunt_title",
+      "kind": "mark",
+      "file": "marks/spark_hunt_title.svg",
+      "tags": [
+        "spark_hunt",
+        "title_card",
+        "game"
+      ],
+      "viewBox": "0 0 720 620",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green"
+      ]
+    },
+    {
+      "id": "scattered_hearts",
+      "kind": "mark",
+      "file": "marks/scattered_hearts.svg",
+      "tags": [
+        "feeling_everywhere",
+        "hundred_times",
+        "hearts_pattern"
+      ],
+      "viewBox": "0 0 1920 1080",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "red"
+      ]
+    },
+    {
+      "id": "crowd_thought_bubbles",
+      "kind": "mark",
+      "file": "marks/crowd_thought_bubbles.svg",
+      "tags": [
+        "crowd_thinking",
+        "nobody_remembers"
+      ],
+      "viewBox": "0 0 600 152",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white"
+      ]
+    },
+    {
+      "id": "dialogue_text",
+      "kind": "text",
+      "file": null,
+      "tags": [
+        "dialogue",
+        "speech",
+        "quote",
+        "line"
+      ],
+      "viewBox": null,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "emphasis_text",
+      "kind": "text",
+      "file": null,
+      "tags": [
+        "emphasis",
+        "bold",
+        "headline",
+        "statement"
+      ],
+      "viewBox": null,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "green",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "id": "bubble_text",
+      "kind": "text",
+      "file": null,
+      "tags": [
+        "thought_text",
+        "internal_monologue"
+      ],
+      "viewBox": null,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_scale": 1.0,
+      "allowed_colors": [
+        "white",
+        "blue",
+        "red"
+      ]
+    }
+  ]
+}

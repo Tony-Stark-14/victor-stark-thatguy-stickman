@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 360" width="180" height="360" style="color:#FFFFFF">
+
+  <path d="M 102.0 108.0 Q 93.8 166.6 86.0 224.0" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 86.0 224.0 Q 65.1 283.1 42.0 342.0" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 86.0 224.0 Q 98.9 285.1 114.0 344.0" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 100 124 L 78 184" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 100 124 L 116 182" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 106.0 16.9 Q 106.0 16.9 112.5 17.5 Q 118.9 18.0 125.1 20.3 Q 131.3 22.6 136.0 27.3 Q 140.7 32.0 144.0 37.6 Q 147.3 43.2 149.6 49.3 Q 151.9 55.4 151.5 61.9 Q 151.1 68.5 149.5 74.8 Q 148.0 81.2 144.2 86.4 Q 140.3 91.7 135.7 96.5 Q 131.2 101.2 124.9 103.2 Q 118.7 105.1 112.3 106.3 Q 106.0 107.5 99.4 107.3 Q 92.7 107.1 87.2 103.5 Q 81.7 99.9 76.6 95.9 Q 71.4 92.0 68.1 86.4 Q 64.8 80.8 62.8 74.7 Q 60.8 68.5 60.5 62.0 Q 60.3 55.4 61.7 48.9 Q 63.2 42.4 66.8 36.8 Q 70.4 31.2 75.9 27.4 Q 81.4 23.7 87.1 20.5 Q 92.9 17.3 99.4 17.1 Z" fill="#000000" stroke="currentColor" stroke-width="4.8"/>
+
+</svg>

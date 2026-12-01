@@ -1,0 +1,705 @@
+{
+  "meta": {
+    "title": "How to make small talk so fun (0:00-1:01 worked example)",
+    "audio_duration": 61.0
+  },
+  "beats": [
+    {
+      "id": "beat_001",
+      "start": 0.0,
+      "end": 1.6,
+      "words": "Some people make small talk",
+      "why": "Hook: two figures in natural two-way conversation",
+      "layout": "TWO_PERSON_STAGE",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_gesture_smile", "slot": "left_figure", "color": "white"},
+        {"element_id": "partner", "asset": "char_longhair_smile", "slot": "right_figure", "color": "white"},
+        {"element_id": "flow_arrows", "asset": "arrow_pair_horizontal", "slot": "between_figures", "color": "green"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_002",
+      "start": 1.6,
+      "end": 2.3,
+      "words": "so fun",
+      "why": "Remove arrows before introducing time metaphor",
+      "add": [],
+      "remove": ["flow_arrows"],
+      "swap": [],
+      "keep": ["you", "partner"]
+    },
+    {
+      "id": "beat_003",
+      "start": 2.3,
+      "end": 3.0,
+      "words": "that an hour",
+      "why": "Time concept -> blue clock pops between speakers",
+      "add": [
+        {"element_id": "clock", "asset": "clock_simple", "slot": "between_figures", "color": "blue"}
+      ],
+      "remove": [],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_neutral"}
+      ],
+      "keep": ["partner"]
+    },
+    {
+      "id": "beat_004",
+      "start": 3.0,
+      "end": 4.0,
+      "words": "disappears.",
+      "why": "Hour vanishes -> radial burst replaces clock",
+      "add": [
+        {"element_id": "burst", "asset": "radial_burst", "slot": "between_figures", "color": "white"}
+      ],
+      "remove": ["clock"],
+      "swap": [],
+      "keep": ["you", "partner"]
+    },
+    {
+      "id": "beat_005",
+      "start": 4.0,
+      "end": 5.2,
+      "words": "You never once",
+      "why": "Focus shifts to solo You before phone prop",
+      "layout": "SOLO_CENTER",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_smile", "slot": "solo_left", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_006",
+      "start": 5.2,
+      "end": 6.4,
+      "words": "check your phone.",
+      "why": "Negated phone distraction -> smartphone + red X",
+      "add": [
+        {"element_id": "phone", "asset": "smartphone", "slot": "beside_left_prop", "color": "white"},
+        {"element_id": "phone_x", "asset": "x_mark_small", "slot": "beside_left_prop", "color": "red", "z": 20}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["you"]
+    },
+    {
+      "id": "beat_007",
+      "start": 6.4,
+      "end": 7.4,
+      "words": "Think about the last time",
+      "why": "Hard cut to bottom-left close-up for memory prompt",
+      "layout": "BOTTOM_LEFT_CLOSEUP",
+      "clear": true,
+      "add": [
+        {"element_id": "closeup", "asset": "char_closeup_thinking", "slot": "closeup_face", "color": "white", "scale": 1.18}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_008",
+      "start": 7.4,
+      "end": 8.7,
+      "words": "that happened to you.",
+      "why": "Memory thought cloud with two figures seated at table",
+      "add": [
+        {"element_id": "cloud", "asset": "thought_cloud", "slot": "thought_cloud_area", "color": "white", "scale": 1.05},
+        {"element_id": "seated", "asset": "char_seated_table", "slot": "cloud_interior", "color": "white", "scale": 1.0, "z": 15}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["closeup"]
+    },
+    {
+      "id": "beat_009",
+      "start": 8.7,
+      "end": 9.6,
+      "words": "Now try to remember",
+      "why": "Clear memory scene as prompt turns inward",
+      "add": [],
+      "remove": ["cloud", "seated"],
+      "swap": [],
+      "keep": ["closeup"]
+    },
+    {
+      "id": "beat_010",
+      "start": 9.6,
+      "end": 11.3,
+      "words": "what you actually said.",
+      "why": "Blanking on exact words -> small thought bubble with ???",
+      "add": [
+        {"element_id": "bubble", "asset": "thought_bubble", "slot": "closeup_bubble", "color": "white", "scale": 0.95},
+        {"element_id": "bubble_q", "asset": "bubble_text", "slot": "closeup_bubble_text", "color": "white", "text": "? ? ?", "font_size": 42, "z": 15}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["closeup"]
+    },
+    {
+      "id": "beat_011",
+      "start": 11.3,
+      "end": 12.2,
+      "words": "You can't.",
+      "why": "Pull back to solo figure thinking with empty thought bubble",
+      "layout": "SOLO_CENTER",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_hand_chin", "slot": "center_figure", "color": "white"},
+        {"element_id": "bubble", "asset": "thought_bubble", "slot": "center_thought_bubble", "color": "white", "scale": 0.55}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_012",
+      "start": 12.2,
+      "end": 14.0,
+      "words": "Almost nobody can.",
+      "why": "Universal inability -> crowd of 5 with empty thought bubbles",
+      "layout": "CROWD",
+      "clear": true,
+      "add": [
+        {"element_id": "crowd", "asset": "char_crowd_five", "slot": "crowd_center", "color": "white"},
+        {"element_id": "bubbles", "asset": "crowd_thought_bubbles", "slot": "crowd_bubbles", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_013",
+      "start": 14.0,
+      "end": 14.7,
+      "words": "But you remember",
+      "why": "Reset to presenter on left before key reveal",
+      "layout": "PRESENTER_HERO",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_smile", "slot": "presenter", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_014",
+      "start": 14.7,
+      "end": 16.6,
+      "words": "exactly how it felt.",
+      "why": "Feeling hero -> giant red heart appears",
+      "add": [
+        {"element_id": "heart", "asset": "heart_large", "slot": "hero_center", "color": "red"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["you"]
+    },
+    {
+      "id": "beat_015",
+      "start": 16.6,
+      "end": 18.1,
+      "words": "That's the strange part.",
+      "why": "Key thesis emphasis -> bold sans-serif text",
+      "add": [
+        {"element_id": "thesis", "asset": "emphasis_text", "slot": "hero_text", "color": "white", "text": "That's the strange part.", "font": "emphasis"}
+      ],
+      "remove": ["heart"],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_gesture_smile"}
+      ],
+      "keep": []
+    },
+    {
+      "id": "beat_016",
+      "start": 18.1,
+      "end": 18.6,
+      "words": "The words",
+      "why": "Two-person stage with transient chatter 'blah blah blah'",
+      "layout": "TWO_PERSON_STAGE",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_gesture", "slot": "left_figure", "color": "white"},
+        {"element_id": "partner", "asset": "char_longhair_neutral", "slot": "right_figure", "color": "white"},
+        {"element_id": "blah", "asset": "dialogue_text", "slot": "above_left_head", "color": "white", "text": "blah blah blah", "font_size": 30}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_017",
+      "start": 18.6,
+      "end": 19.2,
+      "words": "are gone,",
+      "why": "Words disappear immediately",
+      "add": [],
+      "remove": ["blah"],
+      "swap": [],
+      "keep": ["you", "partner"]
+    },
+    {
+      "id": "beat_018",
+      "start": 19.2,
+      "end": 20.9,
+      "words": "but the feeling stayed.",
+      "why": "Feeling lingers between speakers -> small red heart",
+      "add": [
+        {"element_id": "heart_sm", "asset": "heart_small", "slot": "between_figures", "color": "red", "scale": 0.35}
+      ],
+      "remove": [],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_smile"},
+        {"element_id": "partner", "asset": "char_longhair_smile"}
+      ],
+      "keep": []
+    },
+    {
+      "id": "beat_019a",
+      "start": 20.9,
+      "end": 22.1,
+      "words": "So whatever made that",
+      "why": "Good conversation badge on left",
+      "layout": "TWO_OBJECT_COMPARISON",
+      "clear": true,
+      "add": [
+        {"element_id": "badge", "asset": "conversation_badge_green", "slot": "left_object", "color": "green", "scale": 0.90}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_019b",
+      "start": 22.1,
+      "end": 23.3,
+      "words": "conversation great,",
+      "why": "Accentuate 'great' on green badge within 2s cap",
+      "add": [
+        {"element_id": "chk", "asset": "checkmark", "slot": "left_object", "color": "green", "offset": [0.0, -0.15], "scale": 0.70}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["badge"]
+    },
+    {
+      "id": "beat_020",
+      "start": 23.3,
+      "end": 24.4,
+      "words": "it wasn't the clever",
+      "why": "Cleverness symbol -> lightbulb pops in on right",
+      "add": [
+        {"element_id": "bulb", "asset": "lightbulb", "slot": "right_object", "color": "white", "scale": 1.32}
+      ],
+      "remove": ["chk"],
+      "swap": [],
+      "keep": ["badge"]
+    },
+    {
+      "id": "beat_021",
+      "start": 24.4,
+      "end": 26.1,
+      "words": "things anyone said.",
+      "why": "Negate cleverness -> large red X over lightbulb",
+      "add": [
+        {"element_id": "bulb_x", "asset": "x_mark_large", "slot": "right_overlay", "color": "red", "scale": 1.10, "z": 20}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["badge", "bulb"]
+    },
+    {
+      "id": "beat_022",
+      "start": 26.1,
+      "end": 27.0,
+      "words": "Now compare that",
+      "why": "Reset to two-person stage starting with You",
+      "layout": "TWO_PERSON_STAGE",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_smile", "slot": "left_figure", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_023a",
+      "start": 27.0,
+      "end": 28.2,
+      "words": "to how most of your",
+      "why": "Spiky-haired partner enters stage right",
+      "add": [
+        {"element_id": "partner", "asset": "char_spiky_neutral", "slot": "right_figure", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["you"]
+    },
+    {
+      "id": "beat_023b",
+      "start": 28.2,
+      "end": 29.3,
+      "words": "small talk goes.",
+      "why": "You gestures politely before opening line",
+      "add": [],
+      "remove": [],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_gesture"}
+      ],
+      "keep": ["partner"]
+    },
+    {
+      "id": "beat_024",
+      "start": 29.3,
+      "end": 30.4,
+      "words": "How's it going?",
+      "why": "Speaker 1 dialogue pops above left head",
+      "add": [
+        {"element_id": "dlg", "asset": "dialogue_text", "slot": "above_left_head", "color": "white", "text": "How's it goin?"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["you", "partner"]
+    },
+    {
+      "id": "beat_025",
+      "start": 30.4,
+      "end": 31.6,
+      "words": "Good. You?",
+      "why": "Speaker 2 reply pops above right head",
+      "add": [
+        {"element_id": "dlg", "asset": "dialogue_text", "slot": "above_right_head", "color": "white", "text": "Good, u?"}
+      ],
+      "remove": [],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_neutral"}
+      ],
+      "keep": ["partner"]
+    },
+    {
+      "id": "beat_026",
+      "start": 31.6,
+      "end": 32.45,
+      "words": "Good.",
+      "why": "Speaker 1 brief response above left head",
+      "add": [
+        {"element_id": "dlg", "asset": "dialogue_text", "slot": "above_left_head", "color": "white", "text": "Good"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["you", "partner"]
+    },
+    {
+      "id": "beat_027",
+      "start": 32.45,
+      "end": 34.0,
+      "words": "A few more polite lines,",
+      "why": "Polite filler dialogue above right head",
+      "add": [
+        {"element_id": "dlg", "asset": "dialogue_text", "slot": "above_right_head", "color": "white", "text": "Nice weather lately"}
+      ],
+      "remove": [],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_smile"}
+      ],
+      "keep": ["partner"]
+    },
+    {
+      "id": "beat_028",
+      "start": 34.0,
+      "end": 35.0,
+      "words": "a smile,",
+      "why": "Dialogue clears; polite smiles exchanged",
+      "add": [],
+      "remove": ["dlg"],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_gesture_smile"},
+        {"element_id": "partner", "asset": "char_spiky_smile"}
+      ],
+      "keep": []
+    },
+    {
+      "id": "beat_029a",
+      "start": 35.0,
+      "end": 36.1,
+      "words": "and the other person",
+      "why": "Partner turns and walks away with speed lines",
+      "add": [
+        {"element_id": "spd", "asset": "speed_lines", "slot": "walking_speed_lines", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_smile"},
+        {"element_id": "partner", "asset": "char_you_walking", "slot": "walking_away_right"}
+      ],
+      "keep": []
+    },
+    {
+      "id": "beat_029b",
+      "start": 36.1,
+      "end": 37.1,
+      "words": "walks away thinking,",
+      "why": "You watches partner leave",
+      "add": [],
+      "remove": [],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_neutral"}
+      ],
+      "keep": ["partner", "spd"]
+    },
+    {
+      "id": "beat_030",
+      "start": 37.1,
+      "end": 38.4,
+      "words": "that was fine.",
+      "why": "Thought bubble reveals lukewarm verdict 'That was fine'",
+      "add": [
+        {"element_id": "bub", "asset": "thought_bubble", "slot": "right_bubble", "color": "white", "scale": 0.78},
+        {"element_id": "bub_t", "asset": "bubble_text", "slot": "right_bubble_text", "color": "white", "text": "That was fine", "font_size": 30, "z": 15}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["you", "partner", "spd"]
+    },
+    {
+      "id": "beat_031",
+      "start": 38.4,
+      "end": 39.9,
+      "words": "The conversation kept going,",
+      "why": "Green badge + dashed continuation arrow",
+      "layout": "TWO_OBJECT_COMPARISON",
+      "clear": true,
+      "add": [
+        {"element_id": "badge", "asset": "conversation_badge_green", "slot": "left_object", "color": "green", "scale": 0.85},
+        {"element_id": "d_arr", "asset": "arrow_dashed_right", "slot": "between_arrow", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_032a",
+      "start": 39.9,
+      "end": 41.0,
+      "words": "but it never",
+      "why": "Red X interrupts dashed momentum arrow",
+      "add": [
+        {"element_id": "arr_x", "asset": "x_mark_small", "slot": "between_arrow_overlay", "color": "red", "scale": 0.56, "z": 20}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["badge", "d_arr"]
+    },
+    {
+      "id": "beat_032b",
+      "start": 41.0,
+      "end": 42.0,
+      "words": "took off.",
+      "why": "Emphasize stalled momentum while keeping green badge",
+      "add": [],
+      "remove": [],
+      "swap": [
+        {"element_id": "arr_x", "scale": 0.68}
+      ],
+      "keep": ["badge", "d_arr"]
+    },
+    {
+      "id": "beat_033",
+      "start": 42.0,
+      "end": 43.4,
+      "words": "So what actually",
+      "why": "Pivot question -> presenter + giant white ?",
+      "layout": "PRESENTER_HERO",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_gesture", "slot": "presenter", "color": "white"},
+        {"element_id": "q_big", "asset": "question_giant", "slot": "hero_center", "color": "white", "scale": 2.0}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_034",
+      "start": 43.4,
+      "end": 45.0,
+      "words": "makes someone enjoy talking to",
+      "why": "Return to two-person stage showing engaged pair",
+      "layout": "TWO_PERSON_STAGE",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_gesture_smile", "slot": "left_figure", "color": "white"},
+        {"element_id": "partner", "asset": "char_spiky_smile", "slot": "right_figure", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_035",
+      "start": 45.0,
+      "end": 46.9,
+      "words": "you and want to keep doing it?",
+      "why": "Green two-way flow arrows pop between them",
+      "add": [
+        {"element_id": "flow_arrows", "asset": "arrow_pair_horizontal", "slot": "between_figures", "color": "green"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["you", "partner"]
+    },
+    {
+      "id": "beat_036",
+      "start": 46.9,
+      "end": 48.3,
+      "words": "A feeling.",
+      "why": "Answer reveal -> presenter + giant red heart",
+      "layout": "PRESENTER_HERO",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_gesture_smile", "slot": "presenter", "color": "white"},
+        {"element_id": "heart", "asset": "heart_large", "slot": "hero_center", "color": "red"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_037",
+      "start": 48.3,
+      "end": 49.7,
+      "words": "One specific feeling,",
+      "why": "Shift heart slightly left and pop yellow ??? starburst on right",
+      "add": [
+        {"element_id": "burst_q", "asset": "starburst_questions", "slot": "hero_right", "color": "yellow", "scale": 1.38}
+      ],
+      "remove": [],
+      "swap": [
+        {"element_id": "heart", "slot": "hero_mid_left"}
+      ],
+      "keep": ["you"]
+    },
+    {
+      "id": "beat_038",
+      "start": 49.7,
+      "end": 51.4,
+      "words": "and you've felt it a hundred times",
+      "why": "Solo figure surrounded by scattered red hearts",
+      "layout": "SOLO_CENTER",
+      "clear": true,
+      "add": [
+        {"element_id": "hearts_bg", "asset": "scattered_hearts", "slot": "full_canvas", "color": "red", "z": -1},
+        {"element_id": "you", "asset": "char_you_smile", "slot": "center_figure", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_039a",
+      "start": 51.4,
+      "end": 52.5,
+      "words": "without ever putting",
+      "why": "Unnamed concept -> blue ? appears beside solo figure",
+      "add": [
+        {"element_id": "q_blue", "asset": "question_small", "slot": "beside_center_right", "color": "blue", "scale": 0.96}
+      ],
+      "remove": ["hearts_bg"],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_neutral"}
+      ],
+      "keep": []
+    },
+    {
+      "id": "beat_039b",
+      "start": 52.5,
+      "end": 53.6,
+      "words": "a name on it.",
+      "why": "Figure shrugs toward unnamed blue ?",
+      "add": [],
+      "remove": [],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_shrug"}
+      ],
+      "keep": ["q_blue"]
+    },
+    {
+      "id": "beat_040",
+      "start": 53.6,
+      "end": 55.45,
+      "words": "Once you can, you'll finally know",
+      "why": "Warm close-up smile for clarity promise",
+      "layout": "BOTTOM_LEFT_CLOSEUP",
+      "clear": true,
+      "add": [
+        {"element_id": "closeup", "asset": "char_closeup_smile", "slot": "closeup_face", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_041",
+      "start": 55.45,
+      "end": 56.7,
+      "words": "what you're supposed to be doing",
+      "why": "Insight pops in upper right -> white lightbulb",
+      "add": [
+        {"element_id": "bulb", "asset": "lightbulb", "slot": "upper_right", "color": "white", "scale": 1.05}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["closeup"]
+    },
+    {
+      "id": "beat_042",
+      "start": 56.7,
+      "end": 58.0,
+      "words": "in a conversation.",
+      "why": "Lightbulb swaps to green good-conversation badge lower right",
+      "add": [
+        {"element_id": "badge", "asset": "conversation_badge_green", "slot": "lower_right", "color": "green", "scale": 0.95}
+      ],
+      "remove": ["bulb"],
+      "swap": [],
+      "keep": ["closeup"]
+    },
+    {
+      "id": "beat_043",
+      "start": 58.0,
+      "end": 59.5,
+      "words": "But first, you have to",
+      "why": "Pivot to obstacle -> presenter on far left",
+      "layout": "PRESENTER_HERO",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_gesture_smile", "slot": "presenter", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_044",
+      "start": 59.5,
+      "end": 61.0,
+      "words": "see what's getting in the way.",
+      "why": "Obstacle -> white brick wall pops in center",
+      "add": [
+        {"element_id": "wall", "asset": "brick_wall", "slot": "hero_center", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["you"]
+    }
+  ]
+}

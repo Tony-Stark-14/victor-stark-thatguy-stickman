@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" style="color:#FFFFFF">
+  <!-- Jagged red tug-of-war rope -->
+  <path d="M 94 134 L 146 130 L 176 138 L 210 124 L 244 138 L 274 130 L 326 134" fill="none" stroke="#DA0910" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Conflict sparks at center -->
+  <line x1="210" y1="90" x2="210" y2="108" stroke="#DA0910" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="190" y1="98" x2="200" y2="112" stroke="#DA0910" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="230" y1="98" x2="220" y2="112" stroke="#DA0910" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Left stickman leaning back pulling left -->
+  <circle cx="62" cy="64" r="24" fill="#000000" stroke="currentColor" stroke-width="4.8"/>
+  <circle cx="70" cy="60" r="3.2" fill="currentColor"/>
+  <line x1="68" y1="88" x2="94" y2="148" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <line x1="94" y1="148" x2="72" y2="214" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <line x1="94" y1="148" x2="122" y2="214" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <line x1="76" y1="106" x2="126" y2="132" stroke="currentColor" stroke-width="4.8" stroke-linecap="round"/>
+  <!-- Right stickman leaning back pulling right -->
+  <circle cx="358" cy="64" r="24" fill="#000000" stroke="currentColor" stroke-width="4.8"/>
+  <circle cx="350" cy="60" r="3.2" fill="currentColor"/>
+  <line x1="352" y1="88" x2="326" y2="148" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <line x1="326" y1="148" x2="348" y2="214" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <line x1="326" y1="148" x2="298" y2="214" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <line x1="344" y1="106" x2="294" y2="132" stroke="currentColor" stroke-width="4.8" stroke-linecap="round"/>
+</svg>

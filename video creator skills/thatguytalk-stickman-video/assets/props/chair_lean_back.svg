@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" width="200" height="320" style="color:#FFFFFF">
+  <!-- Chair tilting backward -->
+  <path d="M 118 118 L 146 218 L 74 224 L 66 286 M 146 218 L 164 282" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Awkwardly leaning-back spiky stickman -->
+  <line x1="88" y1="112" x2="112" y2="206" stroke="currentColor" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M 112 206 L 66 212 L 54 282" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 94 134 L 62 170" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round"/>
+  <circle cx="80" cy="74" r="36" fill="#000000" stroke="currentColor" stroke-width="4.8"/>
+  <path d="M 48 48 C 52 26 76 14 106 16 L 92 28 L 122 24 L 102 36 L 124 40 C 106 48 72 44 48 48 Z" fill="currentColor" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="68" cy="70" r="3.8" fill="currentColor"/>
+  <circle cx="92" cy="70" r="3.8" fill="currentColor"/>
+  <path d="M 74 90 Q 82 86 90 92" fill="none" stroke="currentColor" stroke-width="4.0" stroke-linecap="round"/>
+  <!-- Tilt motion arc -->
+  <path d="M 142 74 Q 162 94 166 122" fill="none" stroke="#DA0910" stroke-width="4.0" stroke-dasharray="8 8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "title": "The Pause Before You React (30s Generalization Example)",
+    "audio_duration": 29.0
+  },
+  "beats": [
+    {
+      "id": "beat_001",
+      "start": 0.0,
+      "end": 1.8,
+      "words": "You know that second before",
+      "why": "Setup: two-person stage with blue time cue",
+      "layout": "TWO_PERSON_STAGE",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_neutral", "slot": "left_figure", "color": "white"},
+        {"element_id": "partner", "asset": "char_spiky_neutral", "slot": "right_figure", "color": "white"},
+        {"element_id": "clk", "asset": "clock_simple", "slot": "between_figures", "color": "blue", "scale": 0.75}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_002",
+      "start": 1.8,
+      "end": 3.4,
+      "words": "you answer a tough question.",
+      "why": "Partner asks hard question -> dialogue + blue ?",
+      "add": [
+        {"element_id": "q", "asset": "question_small", "slot": "between_figures", "color": "blue"},
+        {"element_id": "dlg", "asset": "dialogue_text", "slot": "above_right_head", "color": "white", "text": "Why do you think that?"}
+      ],
+      "remove": ["clk"],
+      "swap": [
+        {"element_id": "partner", "asset": "char_spiky_gesture"}
+      ],
+      "keep": ["you"]
+    },
+    {
+      "id": "beat_003",
+      "start": 3.4,
+      "end": 5.0,
+      "words": "Your mind starts racing.",
+      "why": "Internal mental chaos -> solo worried figure + scribble cloud",
+      "layout": "SOLO_CENTER",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_worried", "slot": "center_figure", "color": "white"},
+        {"element_id": "scribble", "asset": "scribble_cloud", "slot": "above_center_head", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_004",
+      "start": 5.0,
+      "end": 6.4,
+      "words": "Did I sound dumb?",
+      "why": "Anxiety spike 1 -> red stress ticks + rapid thought bubble",
+      "add": [
+        {"element_id": "ticks", "asset": "stress_ticks", "slot": "center_ticks", "color": "red"},
+        {"element_id": "bub", "asset": "thought_bubble", "slot": "center_thought_bubble", "color": "white", "scale": 0.86},
+        {"element_id": "bub_t", "asset": "bubble_text", "slot": "center_bubble_text", "color": "white", "text": "Did I sound dumb?", "font_size": 26, "z": 15}
+      ],
+      "remove": ["scribble"],
+      "swap": [],
+      "keep": ["you"]
+    },
+    {
+      "id": "beat_005",
+      "start": 6.4,
+      "end": 7.9,
+      "words": "Should I talk faster?",
+      "why": "Anxiety spike 2 -> swap internal thought",
+      "add": [],
+      "remove": [],
+      "swap": [
+        {"element_id": "bub_t", "text": "Talk faster!"}
+      ],
+      "keep": ["you", "ticks", "bub"]
+    },
+    {
+      "id": "beat_006",
+      "start": 7.9,
+      "end": 9.7,
+      "words": "Most people panic",
+      "why": "Universal pattern -> crowd of 5 with red downward stress",
+      "layout": "CROWD",
+      "clear": true,
+      "add": [
+        {"element_id": "crowd", "asset": "char_crowd_five", "slot": "crowd_center", "color": "white"},
+        {"element_id": "bubbles", "asset": "crowd_thought_bubbles", "slot": "crowd_bubbles", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_007",
+      "start": 9.7,
+      "end": 11.4,
+      "words": "and fill the silence with noise.",
+      "why": "Noise overload -> speaker icon + red X negation",
+      "layout": "PRESENTER_HERO",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_worried", "slot": "presenter", "color": "white"},
+        {"element_id": "spk", "asset": "speaker_icon", "slot": "hero_center", "color": "white", "scale": 1.6},
+        {"element_id": "spk_x", "asset": "x_mark_large", "slot": "hero_center", "color": "red", "z": 20}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_008",
+      "start": 11.4,
+      "end": 13.1,
+      "words": "But calm speakers do something different.",
+      "why": "Contrast shift -> composed presenter + green checkmark",
+      "add": [
+        {"element_id": "chk", "asset": "checkmark", "slot": "hero_center", "color": "green", "scale": 1.6}
+      ],
+      "remove": ["spk", "spk_x"],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_gesture_smile"}
+      ],
+      "keep": []
+    },
+    {
+      "id": "beat_009",
+      "start": 13.1,
+      "end": 14.9,
+      "words": "They pause, take one breath,",
+      "why": "Calm reflection -> bottom-left close-up smiling",
+      "layout": "BOTTOM_LEFT_CLOSEUP",
+      "clear": true,
+      "add": [
+        {"element_id": "closeup", "asset": "char_closeup_smile", "slot": "closeup_face", "color": "white"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_010",
+      "start": 14.9,
+      "end": 16.7,
+      "words": "and look the other person in the eye.",
+      "why": "Focused eye contact -> eye + green loop in upper right",
+      "add": [
+        {"element_id": "eye", "asset": "eye", "slot": "upper_right", "color": "white", "scale": 1.3}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["closeup"]
+    },
+    {
+      "id": "beat_011",
+      "start": 16.7,
+      "end": 18.5,
+      "words": "That tiny gap feels scary to you,",
+      "why": "Left fear vs right confidence -> blue ? + yellow starburst",
+      "layout": "TWO_OBJECT_COMPARISON",
+      "clear": true,
+      "add": [
+        {"element_id": "you_w", "asset": "char_you_worried_ticks", "slot": "left_object", "color": "white"},
+        {"element_id": "burst", "asset": "starburst_questions", "slot": "left_object", "color": "yellow", "offset": [0.0, -0.28], "scale": 0.62}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_012",
+      "start": 18.5,
+      "end": 20.4,
+      "words": "yet to them it feels like confidence.",
+      "why": "Audience perception -> calm partner + green badge + aura",
+      "add": [
+        {"element_id": "arrow", "asset": "arrow_single_right", "slot": "between_objects", "color": "green", "scale": 0.85},
+        {"element_id": "badge", "asset": "conversation_badge_green", "slot": "right_object", "color": "green", "scale": 0.9}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": ["you_w", "burst"]
+    },
+    {
+      "id": "beat_013",
+      "start": 20.4,
+      "end": 22.3,
+      "words": "You don't need clever lines.",
+      "why": "Negate clever lines -> lightbulb with red X",
+      "layout": "PRESENTER_HERO",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_gesture_smile", "slot": "presenter", "color": "white"},
+        {"element_id": "bulb", "asset": "lightbulb", "slot": "hero_center", "color": "white", "scale": 1.25},
+        {"element_id": "bulb_x", "asset": "x_mark_large", "slot": "hero_center", "color": "red", "z": 20}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_014",
+      "start": 22.3,
+      "end": 24.2,
+      "words": "Just slow down",
+      "why": "Key thesis emphasis -> bold sans-serif text",
+      "add": [
+        {"element_id": "thesis", "asset": "emphasis_text", "slot": "hero_text", "color": "white", "text": "Slow down and stay present.", "font": "emphasis"}
+      ],
+      "remove": ["bulb", "bulb_x"],
+      "swap": [],
+      "keep": ["you"]
+    },
+    {
+      "id": "beat_015",
+      "start": 24.2,
+      "end": 26.0,
+      "words": "and stay",
+      "why": "Two-person stage with easy two-way green flow",
+      "layout": "TWO_PERSON_STAGE",
+      "clear": true,
+      "add": [
+        {"element_id": "you", "asset": "char_you_smile", "slot": "left_figure", "color": "white"},
+        {"element_id": "partner", "asset": "char_spiky_smile", "slot": "right_figure", "color": "white"},
+        {"element_id": "flow", "asset": "arrow_pair_horizontal", "slot": "between_figures", "color": "green"}
+      ],
+      "remove": [],
+      "swap": [],
+      "keep": []
+    },
+    {
+      "id": "beat_016",
+      "start": 26.0,
+      "end": 27.5,
+      "words": "present.",
+      "why": "Sparks highlight ease of presence",
+      "add": [
+        {"element_id": "sparks", "asset": "sparkles_four", "slot": "between_figures", "color": "yellow", "offset": [0.0, -0.18], "scale": 0.65}
+      ],
+      "remove": [],
+      "swap": [
+        {"element_id": "you", "asset": "char_you_beaming"}
+      ],
+      "keep": ["partner", "flow"]
+    },
+    {
+      "id": "beat_017",
+      "start": 27.5,
+      "end": 29.0,
+      "words": "",
+      "why": "Partner beams back during final hold",
+      "add": [],
+      "remove": [],
+      "swap": [
+        {"element_id": "partner", "asset": "char_spiky_beaming"}
+      ],
+      "keep": ["you", "flow", "sparks"]
+    }
+  ]
+}

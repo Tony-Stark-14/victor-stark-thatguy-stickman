@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 140" width="260" height="140" style="color:#DA0910">
+  <!-- Barbed dart flying right-to-left -->
+  <line x1="36" y1="70" x2="216" y2="70" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 68 48 L 28 70 L 68 92 L 54 70 Z" fill="#000000" stroke="currentColor" stroke-width="5.0" stroke-linejoin="round"/>
+  <path d="M 204 70 L 234 44 L 222 70 L 234 96 Z" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/>
+</svg>

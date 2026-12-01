@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" width="220" height="120" style="color:#FFFFFF">
+
+  <!-- Three calm exhale breath waves -->
+  <path d="M 18 42 Q 70 28 118 36 Q 158 42 178 24 C 188 15 172 10 166 20" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 16 62 Q 82 56 146 62 Q 186 65 202 58" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 22 82 Q 74 94 122 86 Q 158 80 174 96 C 182 106 168 110 162 100" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+
+</svg>

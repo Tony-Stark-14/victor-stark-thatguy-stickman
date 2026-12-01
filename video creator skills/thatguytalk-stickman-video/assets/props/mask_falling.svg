@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240" width="220" height="240" style="color:#FFFFFF">
+  <!-- Sharp downward red spike revealed underneath -->
+  <path d="M 64 42 L 136 42 L 100 144 Z" fill="#000000" stroke="#DA0910" stroke-width="5.2" stroke-linejoin="round"/>
+  <line x1="100" y1="62" x2="100" y2="112" stroke="#DA0910" stroke-width="4.0" stroke-linecap="round"/>
+  <!-- Smiling mask tilting/slipping off down-right -->
+  <g transform="translate(132,162) rotate(24)">
+    <path d="M -46 -32 Q 0 -46 46 -32 Q 52 24 0 46 Q -52 24 -46 -32 Z" fill="#000000" stroke="currentColor" stroke-width="4.8" stroke-linejoin="round"/>
+    <circle cx="-18" cy="-8" r="4" fill="currentColor"/>
+    <circle cx="18" cy="-8" r="4" fill="currentColor"/>
+    <path d="M -20 12 Q 0 28 20 12" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round"/>
+  </g>
+</svg>

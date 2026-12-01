@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 200" width="180" height="200" style="color:#FFFFFF">
+
+  <!-- Shower pipe & conical head -->
+  <path d="M 18 46 Q 48 18 82 26 Q 94 29 94 44" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 80 44 L 108 44 L 128 74 L 60 74 Z" fill="#000000" stroke="currentColor" stroke-width="5.2" stroke-linejoin="round"/>
+  <!-- Water spray dashes -->
+  <line x1="72" y1="90" x2="64" y2="112" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="94" y1="90" x2="94" y2="114" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="116" y1="90" x2="124" y2="112" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="58" y1="128" x2="50" y2="150" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="84" y1="128" x2="82" y2="152" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="106" y1="128" x2="108" y2="152" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="130" y1="128" x2="138" y2="150" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="72" y1="166" x2="68" y2="184" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="96" y1="166" x2="96" y2="186" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="120" y1="166" x2="124" y2="184" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+
+</svg>

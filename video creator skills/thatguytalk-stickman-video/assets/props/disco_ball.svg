@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180" width="160" height="180" style="color:#FFFFFF">
+
+  <line x1="80" y1="8" x2="80" y2="38" stroke="currentColor" stroke-width="4.5"/>
+  <circle cx="80" cy="96" r="56" fill="#000000" stroke="currentColor" stroke-width="5.2"/>
+  <ellipse cx="80" cy="96" rx="28" ry="56" fill="none" stroke="currentColor" stroke-width="3.5"/>
+  <line x1="80" y1="40" x2="80" y2="152" stroke="currentColor" stroke-width="3.5"/>
+  <line x1="26" y1="96" x2="134" y2="96" stroke="currentColor" stroke-width="3.5"/>
+  <path d="M 36 68 Q 80 76 124 68 M 36 124 Q 80 116 124 124" fill="none" stroke="currentColor" stroke-width="3.5"/>
+
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280" style="color:#DA0910">
+<line x1="28" y1="40" x2="28" y2="110" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 18 96 L 28 112 L 38 96" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="28" y1="160" x2="28" y2="230" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 18 216 L 28 232 L 38 216" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="60" y1="40" x2="60" y2="110" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 50 96 L 60 112 L 70 96" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="60" y1="160" x2="60" y2="230" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 50 216 L 60 232 L 70 216" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="180" y1="40" x2="180" y2="110" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 170 96 L 180 112 L 190 96" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="180" y1="160" x2="180" y2="230" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 170 216 L 180 232 L 190 216" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="212" y1="40" x2="212" y2="110" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 202 96 L 212 112 L 222 96" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="212" y1="160" x2="212" y2="230" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 202 216 L 212 232 L 222 216" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

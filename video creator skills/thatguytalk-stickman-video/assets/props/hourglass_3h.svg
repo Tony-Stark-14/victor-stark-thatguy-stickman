@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" width="220" height="260" style="color:#0A70F8">
+  <!-- Minimalist hourglass -->
+  <line x1="56" y1="26" x2="164" y2="26" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="56" y1="184" x2="164" y2="184" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M 68 26 C 68 74 102 94 102 105 C 102 116 68 136 68 184" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 152 26 C 152 74 118 94 118 105 C 118 116 152 136 152 184" fill="none" stroke="currentColor" stroke-width="5.0" stroke-linecap="round"/>
+  <!-- Sand trickle & pile -->
+  <line x1="110" y1="112" x2="110" y2="148" stroke="currentColor" stroke-width="3.6" stroke-dasharray="4 6" stroke-linecap="round"/>
+  <path d="M 78 180 Q 110 154 142 180 Z" fill="none" stroke="currentColor" stroke-width="4.0" stroke-linejoin="round"/>
+  <!-- Clean centered "3 hrs" stroke label -->
+  <path d="M 62 214 Q 74 206 74 216 Q 74 222 66 224 Q 76 226 76 234 Q 74 242 60 238" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 98 210 L 98 240 M 98 226 Q 108 218 112 228 L 112 240" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 124 224 L 124 240 M 124 228 Q 130 220 136 224" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 156 224 Q 146 220 146 228 Q 158 232 156 238 Q 148 242 144 238" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/>
+</svg>

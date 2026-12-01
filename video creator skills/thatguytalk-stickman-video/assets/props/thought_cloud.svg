@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 540" width="1180" height="540" style="color:#FFFFFF">
+
+  <path d="M 270 340
+           C 180 355 155 265 215 220
+           C 190 145 270 85 355 110
+           C 405 45 525 35 595 80
+           C 670 30 795 35 860 90
+           C 955 65 1045 125 1030 205
+           C 1105 235 1095 340 1015 365
+           C 1030 445 935 495 855 460
+           C 790 510 670 505 600 465
+           C 515 505 395 490 355 435
+           C 275 450 225 405 270 340 Z"
+        fill="#000000" stroke="currentColor" stroke-width="14" stroke-linejoin="round"/>
+  <circle cx="132" cy="306" r="24" fill="#000000" stroke="currentColor" stroke-width="12"/>
+  <circle cx="62" cy="356" r="14" fill="#000000" stroke="currentColor" stroke-width="10"/>
+
+</svg>

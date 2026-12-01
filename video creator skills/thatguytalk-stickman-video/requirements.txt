@@ -1,0 +1,9 @@
+# Core Python dependencies (requires Python 3.10 - 3.12 for spacy/thinc compatibility in kokoro)
+Pillow>=10.0.0
+cairosvg>=2.7.0
+numpy>=1.24.0
+soundfile>=0.12.1
+fermion-research>=0.2.15
+kokoro>=0.9.4
+# Optional pre-install for kokoro's spacy English tokenizer (otherwise auto-downloaded on first run inside venv):
+# en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

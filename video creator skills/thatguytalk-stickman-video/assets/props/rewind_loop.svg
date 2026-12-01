@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220" style="color:#FFFFFF">
+  <!-- Circular rewind arrow loop -->
+  <path d="M 60 68 A 74 74 0 1 1 56 146" fill="none" stroke="#0A70F8" stroke-width="5.0" stroke-linecap="round"/>
+  <path d="M 46 86 L 56 60 L 82 70" fill="none" stroke="#0A70F8" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Mini lunch table + two tiny figures inside -->
+  <line x1="104" y1="126" x2="156" y2="126" stroke="currentColor" stroke-width="4.0" stroke-linecap="round"/>
+  <line x1="130" y1="126" x2="130" y2="154" stroke="currentColor" stroke-width="4.0" stroke-linecap="round"/>
+  <circle cx="96" cy="96" r="12" fill="#000000" stroke="currentColor" stroke-width="3.8"/>
+  <line x1="96" y1="108" x2="96" y2="152" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="164" cy="96" r="12" fill="#000000" stroke="currentColor" stroke-width="3.8"/>
+  <line x1="164" y1="108" x2="164" y2="152" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Rewind << chevrons at top -->
+  <path d="M 122 22 L 106 34 L 122 46" fill="none" stroke="#DA0910" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 146 22 L 130 34 L 146 46" fill="none" stroke="#DA0910" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
