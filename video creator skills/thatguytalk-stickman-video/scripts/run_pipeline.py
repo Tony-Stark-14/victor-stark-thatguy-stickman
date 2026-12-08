@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
-"""One-command pipeline: script.txt -> narration.wav -> words.json -> .srt -> MP4 + contact sheet."""
+"""One-command pipeline: script.txt (or --audio + --srt) -> words.json -> .srt -> MP4 + contact sheet."""
 from __future__ import annotations
 
 import argparse
 import json
 import re
+import shutil
 import sys
 from pathlib import Path
 
 from contact_sheet import build_contact_sheet
-from make_srt import build_srt
-from render_video import render_video
+from make_srt import build_srt, srt_to_words
+from render_video import get_audio_duration, render_video
 from resolve_storyboard import DEFAULT_MANIFEST, resolve_storyboard
-from stt_phonon import transcribe_audio
-from tts_kokoro import DEFAULT_PAUSE, DEFAULT_SPEED, DEFAULT_VOICE, synthesize_script
 from validate_storyboard import validate
+
+DEFAULT_VOICE = "am_michael"
+DEFAULT_SPEED = 0.9
+DEFAULT_PAUSE = 0.70
 
 
 # Lightweight deterministic heuristic planner used only when no agent-authored --storyboard is passed
@@ -142,20 +145,37 @@ def build_heuristic_storyboard(script_text: str, words_data: dict) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="End-to-end stickman explainer video pipeline.")
-    parser.add_argument("script", type=Path, help="Input plain-text narration script")
+    parser.add_argument("script", nargs="?", type=Path, default=None, help="Input plain-text narration script (optional if --srt or --words is supplied)")
     parser.add_argument("-o", "--output", type=Path, default=Path("final.mp4"), help="Output MP4 path")
     parser.add_argument("--work-dir", type=Path, default=None, help="Directory for intermediate WAV, JSON, SRT, cache")
     parser.add_argument("--storyboard", type=Path, default=None, help="Delta storyboard JSON (recommended: agent-authored)")
-    parser.add_argument("--audio", type=Path, default=None, help="Optional existing WAV to skip Kokoro TTS")
+    parser.add_argument("--audio", type=Path, default=None, help="Optional existing audio file (.wav/.mp3/.m4a) to skip Kokoro TTS")
     parser.add_argument("--words", type=Path, default=None, help="Optional existing words.json to skip Phonon STT")
+    parser.add_argument("--srt", type=Path, default=None, help="Optional existing .srt file to derive words.json and skip Phonon STT")
     parser.add_argument("--voice", default=DEFAULT_VOICE, help=f"Kokoro voice (default: {DEFAULT_VOICE})")
     parser.add_argument("--speed", type=float, default=DEFAULT_SPEED, help=f"TTS speed multiplier (default: {DEFAULT_SPEED})")
     parser.add_argument("--pause", type=float, default=DEFAULT_PAUSE, help=f"Pause between paragraphs/parts in seconds (default: {DEFAULT_PAUSE})")
     parser.add_argument("--phonon-model", default="phonon-2.5-en", help="Phonon model alias (default: phonon-2.5-en)")
     parser.add_argument("--retime", action="store_true", help="Retime provided --storyboard beats to match generated words.json")
     parser.add_argument("--burn-captions", action="store_true", help="Burn SRT captions into MP4 (off by default)")
-    parser.add_argument("--prepare-only", action="store_true", help="Stop after TTS + STT + SRT so agent can author storyboard")
+    parser.add_argument("--prepare-only", action="store_true", help="Stop after TTS + STT/SRT preparation so agent can author storyboard")
     args = parser.parse_args()
+
+    if args.script is not None and not args.script.exists():
+        parser.error(f"Script file not found: {args.script}")
+    if args.audio is not None and not args.audio.exists():
+        parser.error(f"Audio file not found: {args.audio}")
+    if args.words is not None and not args.words.exists():
+        parser.error(f"Words JSON file not found: {args.words}")
+    if args.srt is not None and not args.srt.exists():
+        parser.error(f"SRT file not found: {args.srt}")
+
+    if args.script is None and args.srt is None and args.words is None:
+        parser.error("Provide a narration script path unless --srt or --words is passed.")
+
+    skip_tts_for_srt_prep = bool(args.prepare_only and args.audio is None and args.script is None and (args.srt is not None or args.words is not None))
+    if args.audio is None and not skip_tts_for_srt_prep and args.script is None:
+        parser.error("Provide a narration script path when synthesizing audio with Kokoro TTS (or pass --audio).")
 
     out_mp4 = args.output.resolve()
     work_dir = (args.work_dir or out_mp4.parent / f"{out_mp4.stem}_work").resolve()
@@ -168,10 +188,12 @@ def main() -> int:
     resolved_path = work_dir / "storyboard_resolved.json"
     sheet_path = out_mp4.with_name(f"{out_mp4.stem}_contact_sheet.png")
 
-    script_text = args.script.read_text(encoding="utf-8")
+    script_text = args.script.read_text(encoding="utf-8") if args.script else ""
 
-    # 1. TTS
-    if not args.audio:
+    # 1. TTS (skipped whenever --audio is supplied, or --prepare-only from --srt/--words alone)
+    if not args.audio and not skip_tts_for_srt_prep:
+        from tts_kokoro import synthesize_script
+
         synthesize_script(
             text=script_text,
             out_wav=wav_path,
@@ -181,18 +203,35 @@ def main() -> int:
             segments_json=work_dir / "tts_segments.json",
         )
 
-    # 2. Phonon STT
-    if not args.words:
-        words_data = transcribe_audio(wav_path, words_path, model=args.phonon_model)
-    else:
+    # 2. Timing (use --words, else derive from --srt, else Phonon STT)
+    if args.words is not None:
         words_data = json.loads(words_path.read_text(encoding="utf-8"))
+    elif args.srt is not None:
+        audio_dur = get_audio_duration(wav_path) if args.audio is not None else None
+        words_data = srt_to_words(args.srt, out_words_json=words_path, audio_duration=audio_dur)
+    else:
+        from stt_phonon import transcribe_audio
 
-    # 3. SRT
-    build_srt(words_path, srt_path)
+        words_data = transcribe_audio(wav_path, words_path, model=args.phonon_model)
+
+    if not script_text:
+        script_text = words_data.get("text", "")
+
+    # 3. SRT (preserve supplied --srt sidecar cleanly, otherwise generate from words.json)
+    if args.srt is not None:
+        if args.srt.resolve() != srt_path.resolve():
+            srt_path.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(args.srt.resolve(), srt_path)
+    else:
+        build_srt(words_path, srt_path)
 
     if args.prepare_only:
-        print(f"Prepared audio & timing:\n  WAV:   {wav_path}\n  WORDS: {words_path}\n  SRT:   {srt_path}")
+        wav_line = f"  AUDIO: {wav_path}\n" if (args.audio or not skip_tts_for_srt_prep) else ""
+        print(f"Prepared audio & timing:\n{wav_line}  WORDS: {words_path}\n  SRT:   {srt_path}")
         return 0
+
+    if not wav_path.exists():
+        parser.error("Audio file is required for rendering; pass --audio or provide a narration script for Kokoro TTS.")
 
     # 4. Storyboard (use agent-authored if provided, else heuristic fallback)
     if args.storyboard:

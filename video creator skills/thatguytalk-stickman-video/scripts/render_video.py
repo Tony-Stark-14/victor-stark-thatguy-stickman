@@ -10,11 +10,16 @@ import re
 import subprocess
 import sys
 import tempfile
+import wave
 from pathlib import Path
 
 import cairosvg
-import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
+
+try:
+    import soundfile as sf
+except ImportError:
+    sf = None
 
 from resolve_storyboard import CANVAS_HEIGHT, CANVAS_WIDTH, SKILL_ROOT
 
@@ -27,23 +32,34 @@ FPS = 30
 
 def get_audio_duration(audio_path: Path) -> float:
     """Return exact duration of WAV/audio file in seconds."""
-    if audio_path.suffix.lower() == ".wav":
+    if audio_path.suffix.lower() == ".wav" and sf is not None:
         info = sf.info(str(audio_path))
         return float(info.duration)
-    out = subprocess.check_output(
-        [
-            "ffprobe",
-            "-v",
-            "quiet",
-            "-show_entries",
-            "format=duration",
-            "-of",
-            "default=noprint_wrappers=1:nokey=1",
-            str(audio_path),
-        ],
-        text=True,
-    )
-    return float(out.strip())
+    try:
+        out = subprocess.check_output(
+            [
+                "ffprobe",
+                "-v",
+                "quiet",
+                "-show_entries",
+                "format=duration",
+                "-of",
+                "default=noprint_wrappers=1:nokey=1",
+                str(audio_path),
+            ],
+            text=True,
+        )
+        if out.strip():
+            return float(out.strip())
+    except (FileNotFoundError, subprocess.SubprocessError, ValueError):
+        if audio_path.suffix.lower() != ".wav":
+            raise
+    if audio_path.suffix.lower() == ".wav":
+        with wave.open(str(audio_path), "rb") as wf:
+            rate = wf.getframerate()
+            if rate > 0:
+                return float(wf.getnframes()) / float(rate)
+    raise RuntimeError(f"Could not determine audio duration for: {audio_path}")
 
 
 def parse_viewbox(vb: str | None) -> tuple[float, float]:

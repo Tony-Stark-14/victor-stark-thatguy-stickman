@@ -52,7 +52,7 @@ Evaluate the entire timeline across all six dimensions:
 
 ### 3. Write and Deliver the Markdown Fix Brief (`.md`)
 
-Write the complete agent-ready brief to a Markdown file in the output directory (for example, `artifacts/file_generation/ttl=63d/output/stickman_qa_brief.md`) and present it to the user via `google:show_file`.
+Write the complete agent-ready brief to a Markdown file in the output directory (for example, `qa/stickman_qa_brief.md` or `stickman_qa_brief.md`) and present it to the user (using `google:show_file` if available, or standard workspace links/attachments).
 
 Structure the Markdown file in this exact order so a downstream AI agent can parse and apply it directly:
 

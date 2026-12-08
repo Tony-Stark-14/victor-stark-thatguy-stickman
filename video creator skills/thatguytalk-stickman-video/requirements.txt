@@ -1,6 +1,9 @@
-# Core Python dependencies (requires Python 3.10 - 3.12 for spacy/thinc compatibility in kokoro)
+# Core rendering & QA dependencies (sufficient when using --audio + --srt or --words)
 Pillow>=10.0.0
 cairosvg>=2.7.0
+
+# Optional TTS/STT dependencies (only required when synthesizing audio with Kokoro or running Phonon STT;
+# requires Python 3.10 - 3.12 for spacy/thinc compatibility in kokoro)
 numpy>=1.24.0
 soundfile>=0.12.1
 fermion-research>=0.2.15
