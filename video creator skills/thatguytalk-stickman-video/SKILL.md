@@ -25,7 +25,8 @@ Convert a plain-text narration script (or pre-made audio + `.srt` captions) into
 
 ## System & Python Prerequisites
 
-- **Rendering-only (Path B: `--audio` + `--srt` / `--words`)**: Any Python `3.10+`, `ffmpeg` + `ffprobe`, `cairo` (`brew install ffmpeg cairo` or `apt install ffmpeg libcairo2-dev`), and `pip install -r requirements-render.txt` (`Pillow`, `cairosvg`). No `kokoro` or `fermion-research` needed.
+- **Rendering-only (Path B: `--audio` + `--srt` / `--words`)**: Any Python `3.10+`, `ffmpeg` + `ffprobe`, `cairo` (`brew install ffmpeg cairo` or `apt install ffmpeg libcairo2-dev`), and `pip install -r requirements-render.txt` (`Pillow`, `cairosvg`; in Gemini Task / cloud VMs, use `pip install --user -r requirements-render.txt`). No `kokoro` or `fermion-research` needed.
+  > **Gemini Cloud Tip**: Because Gemini Web's file picker blocks raw `.wav` uploads, upload audio inside a `.zip` (e.g., `narration_audio.zip`) alongside `.srt`, `script.txt`, and `stickman-skills.zip`, then `unzip -q narration_audio.zip && unzip -q stickman-skills.zip` inside the VM.
 - **Full TTS + STT (Path A: `script.txt` only)**: Python `3.10`–`3.12` (required for `spacy`/`thinc` wheels used by `kokoro`), `ffmpeg` + `ffprobe`, `cairo`, and `pip install -r requirements.txt`:
   ```bash
   python3.11 -m venv .venv
@@ -94,7 +95,7 @@ Apply these design & timing rules (details in [references/pacing-and-sync.md](re
    - `yellow` (`#F8F81A`): `???` starbursts and 4-point sparkles
    - `purple` (`#C817CC`): speaker aura rings
    - `dimmed` (`#5A5A5A`): backgrounded character
-7. **Keep the screen clean**: Lock character IDs in place within a layout; keep `1–4` non-character elements per beat; cap dialogue/bubble quotes at `<= 6` words; build lists **additively**; show negations by adding `x_mark_small`/`x_mark_large` (`z: 20`) over the prop. Ensure text (`dialogue_text`, `emphasis_text`, `bubble_text`) never overlaps any asset or container border (place elements/text inside `thought_cloud` or `thought_bubble` with `z >= 15` and clear interior padding).
+7. **Keep the screen clean**: Lock character IDs in place within a layout; keep `1–4` non-character elements per beat; cap dialogue/bubble quotes at `<= 6` words; build lists **additively**; show negations by adding `x_mark_small`/`x_mark_large` (`z: 20`) over the prop. Ensure text (`dialogue_text`, `emphasis_text`, `bubble_text`) never overlaps any asset or container border (place elements/text inside `thought_cloud` or `thought_bubble` with `z >= 15` and clear interior padding), and avoid unsupported Unicode glyphs missing from `PatrickHand`/`Caveat` (such as `≠` or `→`; use `"VS."`, `"NOT"`, or SVG arrows/X overlays instead).
 8. **New prop fallback**: If an essential concept lacks an asset in `assets/manifest.json`, either use a short label or draw a thin white outline SVG following the checklist in [references/style-guide.md](references/style-guide.md) and register it in `assets/manifest.json`.
 
 ### Step 3 — Resolve, Validate, Render & QA
